@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Careers at CodeCrafters: apply for our Forward Deployed Engineer role with your CV. ATS-friendly PDF and DOCX applications.">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <link rel="canonical" href="https://codecrafters.com.lk/careers.html">
+    <title>Careers | CodeCrafters</title>
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="CodeCrafters">
+    <meta property="og:title" content="Careers | CodeCrafters">
+    <meta property="og:description" content="Join CodeCrafters. See our open roles and apply with your CV.">
+    <meta property="og:url" content="https://codecrafters.com.lk/careers.html">
+    <meta property="og:image" content="https://codecrafters.com.lk/img/logo.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/png" href="img/favicon-32.png" sizes="32x32">
+    <link rel="apple-touch-icon" href="img/favicon-192.png">
+    <script src="js/preloader.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/work.css">
+    <link rel="stylesheet" href="css/careers.css">
+    <script type="application/ld+json">
+        {
+            "@context":"https://schema.org",
+            "@type":"BreadcrumbList",
+            "itemListElement":[
+                {"@type":"ListItem","position":1,"name":"Home","item":"https://codecrafters.com.lk/"},
+                {"@type":"ListItem","position":2,"name":"Careers","item":"https://codecrafters.com.lk/careers.html"}
+            ]
+        }
+    </script>
+</head>
+<body>
+<div id="site-navbar" data-page="careers"></div>
+<main>
+    <section class="cr-hero">
+        <div class="cr-hero-grid"></div>
+        <div class="container cr-hero-inner">
+            <div class="cr-hero-copy">
+                <div class="badge"><span class="dot"></span> Careers</div>
+                <h1>Build software where our clients actually use it.</h1>
+                <p>Join CodeCrafters and work directly with clients, turning real business problems into shipped products.</p>
+                <div class="cr-hero-actions">
+                    <a href="#positions" class="btn-primary">View Open Roles <span class="arrow">→</span></a>
+                </div>
+            </div>
+            <aside class="cr-glance" aria-label="How hiring works">
+                <h2>How hiring works</h2>
+                <dl>
+                    <div><dt>1</dt><dd>Apply with your CV</dd></div>
+                    <div><dt>2</dt><dd>Skills screening and CV review</dd></div>
+                    <div><dt>3</dt><dd>Technical interview</dd></div>
+                    <div><dt>4</dt><dd>Offer</dd></div>
+                </dl>
+            </aside>
+        </div>
+    </section>
+
+    <section class="section cr-positions" id="positions">
+        <div class="container cr-apply-inner">
+            <div class="section-head-center">
+                <div class="badge">OPEN POSITIONS</div>
+                <h2>Current <span class="grad-text">Openings</span></h2>
+            </div>
+            <div id="cr-jobs" aria-live="polite"><p>Loading open roles…</p></div>
+        </div>
+    </section>
+
+    <section class="section cr-apply" id="apply">
+        <div class="container cr-apply-inner">
+            <div class="section-head-center">
+                <div class="badge">APPLY</div>
+                <h2>Send Us Your <span class="grad-text">CV</span></h2>
+            </div>
+            <div class="cr-notice cr-notice-top" role="note">
+                <strong>ATS-friendly CV tips:</strong> upload a text-based PDF or DOCX (not a scan), use clear headings such as Skills, Experience, Projects and Education, and name the technologies you have really used. Applications are screened for role-related keywords and then reviewed by our team.
+            </div>
+            <form class="cr-form" id="cr-form" enctype="multipart/form-data">
+                <div class="cr-honey" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+                <div class="cr-grid">
+                    <div class="cr-field cr-wide"><label for="f-job_id">Role<span class="cr-req" aria-hidden="true">*</span></label><select id="f-job_id" name="job_id" required><option value="">Select…</option></select></div>
+                    <div class="cr-field"><label for="f-full_name">Full name<span class="cr-req" aria-hidden="true">*</span></label><input type="text" id="f-full_name" name="full_name" maxlength="190" required></div>
+                    <div class="cr-field"><label for="f-email">Email address<span class="cr-req" aria-hidden="true">*</span></label><input type="email" id="f-email" name="email" maxlength="190" required></div>
+                    <div class="cr-field"><label for="f-phone">Phone number<span class="cr-req" aria-hidden="true">*</span></label><input type="tel" id="f-phone" name="phone" maxlength="190" required></div>
+                    <div class="cr-field"><label for="f-linkedin">LinkedIn profile URL</label><input type="url" id="f-linkedin" name="linkedin" maxlength="190"></div>
+                    <div class="cr-field cr-wide"><label for="f-portfolio">GitHub / portfolio URL</label><input type="url" id="f-portfolio" name="portfolio" maxlength="190"></div>
+                    <div class="cr-field cr-wide"><label for="f-cv">CV (PDF or DOCX, max 2 MB)<span class="cr-req" aria-hidden="true">*</span></label><input type="file" id="f-cv" name="cv" accept=".pdf,.docx" required></div>
+                    <div class="cr-field cr-wide"><label for="f-cover_note">Short note (optional)</label><textarea id="f-cover_note" name="cover_note" rows="4" maxlength="2000"></textarea></div>
+                </div>
+                <label class="cr-opt cr-check"><input type="checkbox" name="consent" value="1" required><span>I agree that CodeCrafters may store and process my CV and details for recruitment.</span></label>
+                <div class="cr-actions"><button type="submit" class="btn-primary" id="cr-submit">Submit Application</button></div>
+                <p class="cr-status" id="cr-status" role="status" aria-live="polite"></p>
+            </form>
+            <div class="cr-success" id="cr-success" hidden tabindex="-1">
+                <div class="cr-success-ico" aria-hidden="true">✓</div>
+                <h3>Application received</h3>
+                <p>Thank you. If you are shortlisted, we will contact you about the next steps.</p>
+                <a href="index.html" class="btn-ghost">Back to Home</a>
+            </div>
+        </div>
+    </section>
+</main>
+<div id="site-footer" data-variant="compact" data-footer-class="wk-footer"></div>
+<script src="js/components.js"></script>
+<script src="js/careers.js"></script>
+</body>
+</html>

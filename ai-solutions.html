@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AI and machine learning solutions for business: predictive models, NLP, computer vision, forecasting, chatbots, workflow automation and integration into your existing software.">
+    <meta name="keywords" content="machine learning development, machine learning company Sri Lanka, MLOps, computer vision, NLP, time series forecasting, AI solutions company, custom AI chatbot development, business process automation, machine learning development, RAG knowledge search, AI integration, predictive analytics">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <link rel="canonical" href="https://codecrafters.com.lk/ai-solutions.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="CodeCrafters">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="AI Solutions for Business | Chatbots, Automation &amp; ML | CodeCrafters">
+    <meta property="og:description" content="Custom AI chatbots, workflow automation, knowledge search and predictive analytics built into the tools your business already uses.">
+    <meta property="og:url" content="https://codecrafters.com.lk/ai-solutions.html">
+    <meta property="og:image" content="https://codecrafters.com.lk/img/logo.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="AI Solutions for Business | CodeCrafters">
+    <meta name="twitter:description" content="Custom AI chatbots, workflow automation, knowledge search and predictive analytics.">
+    <meta name="twitter:image" content="https://codecrafters.com.lk/img/logo.png">
+    <title>AI Solutions for Business | Chatbots, Automation &amp; ML | CodeCrafters</title>
+    <link rel="icon" type="image/png" href="img/favicon-32.png" sizes="32x32">
+    <link rel="apple-touch-icon" href="img/favicon-192.png">
+    <script src="js/preloader.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/ai-solutions.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/devicon@2.16.0/devicon.min.css">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "AI Solutions",
+        "serviceType": "AI and machine learning development",
+        "url": "https://codecrafters.com.lk/ai-solutions.html",
+        "description": "Machine learning and AI development: predictive models, NLP, computer vision, forecasting, recommendations, MLOps, chatbots and workflow automation for business software.",
+        "provider": {"@type": "ProfessionalService", "name": "CodeCrafters", "url": "https://codecrafters.com.lk/"},
+        "areaServed": "Worldwide"
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://codecrafters.com.lk/"},
+            {"@type": "ListItem", "position": 2, "name": "AI Solutions", "item": "https://codecrafters.com.lk/ai-solutions.html"}
+        ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {"@type": "Question", "name": "Do we need a lot of data to get started?", "acceptedAnswer": {"@type": "Answer", "text": "Not usually. Most business AI projects build on pre-trained models and your own documents or records, so we can start with what you already have and improve it over time."}},
+            {"@type": "Question", "name": "How much does an AI project cost?", "acceptedAnswer": {"@type": "Answer", "text": "Our packages above show starting prices for assistants, automation and machine learning projects. Larger or custom projects are quoted after a discovery call, based on scope, data and the systems involved."}},
+            {"@type": "Question", "name": "How do you know a model is actually good?", "acceptedAnswer": {"@type": "Answer", "text": "We compare every model against a simple baseline and test it on data it has never seen. We report the metrics that match your decision, break errors down by segment and agree what good enough means before we build."}},
+            {"@type": "Question", "name": "Do you always use deep learning?", "acceptedAnswer": {"@type": "Answer", "text": "No. For many business problems with tabular data, gradient boosting or even a simple regression is more accurate, cheaper and easier to explain. We use deep learning when the data, such as images, audio or text, calls for it."}},
+            {"@type": "Question", "name": "What happens if the model gets worse over time?", "acceptedAnswer": {"@type": "Answer", "text": "Real-world data changes, which is called drift. We monitor inputs and prediction quality, alert you when they move, and retrain on a schedule or when quality drops."}},
+            {"@type": "Question", "name": "Is our data safe?", "acceptedAnswer": {"@type": "Answer", "text": "We design around your data: only the information a feature needs is sent to a model, access follows your existing permissions, and we can use providers or hosting options that fit your privacy requirements."}},
+            {"@type": "Question", "name": "How long does an AI project take?", "acceptedAnswer": {"@type": "Answer", "text": "A focused proof of concept often takes two to four weeks. Production integrations depend on scope, data quality and the systems involved, and we confirm a timeline after the discovery call."}},
+            {"@type": "Question", "name": "Can you add AI to our existing website or app?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We commonly add assistants, search and automation to existing web, mobile and internal systems through APIs without rebuilding them."}},
+            {"@type": "Question", "name": "How do you keep AI answers accurate?", "acceptedAnswer": {"@type": "Answer", "text": "We ground answers in your approved content, test against real questions, add human review where the stakes are high, and monitor quality after launch."}}
+        ]
+    }
+    </script>
+</head>
+<body>
+<!-- NAVBAR -->
+<div id="site-navbar" data-page="ai-solutions"></div>
+<main>
+
+    <!-- =====================================================
+         HERO
+    ====================================================== -->
+    <section class="ai-hero">
+        <div class="ai-grid"></div>
+        <div class="ai-glow ai-glow-one"></div>
+        <div class="ai-glow ai-glow-two"></div>
+        <div class="container ai-hero-inner">
+            <div class="ai-copy">
+                <div class="badge">
+                    <span class="dot"></span>
+                    AI, Machine Learning &amp; Data Science
+                </div>
+                <h1>
+                    AI That Does Real Work
+                    <span>for Your Business.</span>
+                </h1>
+                <p>
+                    We design and build practical AI and machine learning:
+                    assistants, automation, data science, predictive models
+                    and document AI, connected to the systems your team already uses.
+                </p>
+                <div class="ai-actions">
+                    <a href="index.html#contact" class="cta-primary">
+                        Book a Free AI Consultation
+                        <span>→</span>
+                    </a>
+                    <a href="#services" class="ai-outline">
+                        Explore Services
+                    </a>
+                </div>
+                <div class="ai-trust">
+                    <div>
+                        <strong>01</strong>
+                        <span>Built on Your Data</span>
+                    </div>
+                    <div>
+                        <strong>02</strong>
+                        <span>Easy Integration</span>
+                    </div>
+                    <div>
+                        <strong>03</strong>
+                        <span>Human Oversight</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- AI ASSISTANT PREVIEW -->
+            <div class="ai-preview-wrap" aria-hidden="true">
+                <div class="ai-window">
+                    <div class="ai-window-top">
+                        <span class="window-dots">
+                            <i></i>
+                            <i></i>
+                            <i></i>
+                        </span>
+                        <span>AI Assistant</span>
+                        <b>● Online</b>
+                    </div>
+                    <div class="ai-chat-body">
+                        <small>AI ASSISTANT</small>
+                        <div class="ai-msg ai-msg-user">What's our refund policy for annual plans?</div>
+                        <div class="ai-msg ai-msg-bot">Annual plans can be refunded within 30 days of purchase. I've linked the policy and drafted a reply for the customer.</div>
+                        <div class="ai-chip-row"><span>Source: Policy v3</span><span>Draft ready</span></div>
+                        <div class="ai-typing"><b></b><b></b><b></b></div>
+                    </div>
+                </div>
+                <div class="ai-float ai-float-one">
+                    ✓ 24/7 Instant Answers
+                </div>
+                <div class="ai-float ai-float-two">
+                    ▣ Your Own Data
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================
+         SERVICES
+    ====================================================== -->
+    <section class="ai-section" id="services">
+        <div class="container">
+            <div class="ai-heading">
+                <div class="badge">
+                    WHAT WE BUILD
+                </div>
+                <h2>
+                    AI Solutions for
+                    <span>Every Part of the Business</span>
+                </h2>
+                <p>
+                    Pick one focused use case or build a full roadmap.
+                    Each solution is scoped around a measurable outcome.
+                </p>
+            </div>
+            <div class="ai-services">
+                <article>
+                    <div class="ai-icon">✦</div>
+                    <h3>AI Chatbots &amp; Assistants</h3>
+                    <p>Customer-facing and internal assistants that answer questions, take actions and hand off to your team when needed.</p>
+                    <a href="#process">Learn more →</a>
+                </article>
+                <article>
+                    <div class="ai-icon">⚙</div>
+                    <h3>Workflow Automation</h3>
+                    <p>Automate repetitive tasks like data entry, approvals, reporting and email triage across your existing systems.</p>
+                    <a href="#process">Learn more →</a>
+                </article>
+                <article>
+                    <div class="ai-icon">⌕</div>
+                    <h3>Knowledge Search (RAG)</h3>
+                    <p>Ask questions across your documents, wikis and databases and get answers with sources, not guesses.</p>
+                    <a href="#process">Learn more →</a>
+                </article>
+                <article>
+                    <div class="ai-icon">↗</div>
+                    <h3>Predictive Analytics</h3>
+                    <p>Forecast demand, spot churn risk and flag anomalies with models trained on your own historical data.</p>
+                    <a href="#process">Learn more →</a>
+                </article>
+                <article>
+                    <div class="ai-icon">▤</div>
+                    <h3>Document &amp; Vision AI</h3>
+                    <p>Extract data from invoices, forms and images, classify documents and automate checks that used to be manual.</p>
+                    <a href="#process">Learn more →</a>
+                </article>
+                <article>
+                    <div class="ai-icon">⇄</div>
+                    <h3>AI Integration</h3>
+                    <p>Add smart search, summaries and recommendations to your existing website, mobile app or software.</p>
+                    <a href="#process">Learn more →</a>
+                </article>
+
+                <article>
+                    <div class="ai-icon">▥</div>
+                    <h3>Data Science &amp; Analytics</h3>
+                    <p>Explore your data, find what drives sales, costs and churn, and turn it into clear, evidence-based recommendations.</p>
+                    <a href="#process">Learn more →</a>
+                </article>
+                <article>
+                    <div class="ai-icon">◫</div>
+                    <h3>Dashboards &amp; Reporting</h3>
+                    <p>Interactive dashboards and automated reports that keep your team on live numbers instead of manual spreadsheets.</p>
+                    <a href="#process">Learn more →</a>
+                </article>
+                <article>
+                    <div class="ai-icon">⛁</div>
+                    <h3>Data Engineering &amp; Cleaning</h3>
+                    <p>Collect, clean and connect data from spreadsheets, databases and apps into one reliable source ready for analysis.</p>
+                    <a href="#process">Learn more →</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================
+         PRICING
+    ====================================================== -->
+    <section class="ai-pricing" id="pricing">
+        <div class="container">
+            <div class="ai-heading pricing-heading">
+                <div class="badge">
+                    AI &amp; MACHINE LEARNING PACKAGES
+                </div>
+                <h2>
+                    Simple
+                    <span>Pricing</span>
+                    for Every Stage of AI
+                </h2>
+                <p>
+                    Starting prices for common AI and machine learning
+                    projects. We can tailor every package to your data,
+                    tools and goals.
+                </p>
+            </div>
+
+            <!-- TECHNOLOGIES -->
+            <div class="ai-tech-stack">
+                <div class="ai-tech-heading">
+                    <span class="pricing-label">TECHNOLOGIES WE USE</span>
+                    <h3>
+                        Built with the
+                        <span>Right AI Stack</span>
+                    </h3>
+                    <p>
+                        Tools are chosen to fit your data, budget, privacy
+                        needs and existing systems. Not every project needs
+                        every tool.
+                    </p>
+                </div>
+                <div class="ai-tech-logos">
+                    <div>
+                        <i class="devicon-python-plain colored"></i>
+                        <span>Python</span>
+                    </div>
+                    <div>
+                        <i class="devicon-scikitlearn-plain colored"></i>
+                        <span>scikit-learn</span>
+                    </div>
+                    <div>
+                        <i class="devicon-pandas-plain colored"></i>
+                        <span>pandas</span>
+                    </div>
+                    <div>
+                        <i class="devicon-pytorch-original colored"></i>
+                        <span>PyTorch</span>
+                    </div>
+                    <div>
+                        <i class="devicon-opencv-plain colored"></i>
+                        <span>OpenCV</span>
+                    </div>
+                    <div>
+                        <i class="devicon-fastapi-plain colored"></i>
+                        <span>FastAPI</span>
+                    </div>
+                    <div>
+                        <i class="devicon-docker-plain colored"></i>
+                        <span>Docker</span>
+                    </div>
+                    <div>
+                        <i class="devicon-jupyter-plain colored"></i>
+                        <span>Jupyter</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="ai-price-group">
+                <h3>AI assistants &amp; automation</h3>
+                <p>Chatbots, knowledge search and workflow automation.</p>
+            </div>
+            <div class="pricing-grid ai-pricing-grid">
+                <article class="pricing-card">
+                    <div class="pricing-top">
+                        <span class="pricing-label">PLAN 01</span>
+                        <span class="complexity-badge complexity-low">Low Complexity</span>
+                        <h3>Starter AI Assistant</h3>
+                        <div class="pricing-plan-logos">
+                            <i class="devicon-python-plain colored"></i>
+                            <i class="devicon-fastapi-plain colored"></i>
+                            <span>Python + FastAPI</span>
+                        </div>
+                        <p>A focused assistant trained on your own content and added to your website or WhatsApp.</p>
+                    </div>
+                    <div class="price">
+                        <span class="currency">USD</span>
+                        <strong>450</strong>
+                        <span class="price-note">starting from</span>
+                    </div>
+                    <a href="index.html#contact" class="pricing-btn">
+                        Get Started
+                        <span>→</span>
+                    </a>
+                    <div class="pricing-divider"></div>
+                    <h4>What's included</h4>
+                    <ul class="pricing-features">
+                        <li>
+                            <span>✓</span>
+                            Chatbot for your website or WhatsApp
+                        </li>
+                        <li>
+                            <span>✓</span>
+                            Trained on your documents and FAQs
+                        </li>
+                        <li>
+                            <span>✓</span>
+                            Answers with sources
+                        </li>
+                        <li>
+                            <span>✓</span>
+                            Hand-off to your team
+                        </li>
+                        <li>
+                            <span>✓</span>
+                            Basic usage report
+                        </li>
+                    </ul>
+                </article>
+                <article class="pricing-card pricing-featured">
+                    <div class="popular-badge">MOST POPULAR</div>
+                    <div class="pricing-top">
+                        <span class="pricing-label">PLAN 02</span>
+                        <span class="complexity-badge complexity-medium">Medium Complexity</span>
+                        <h3>Business AI Automation</h3>
+                        <div class="pricing-plan-logos">
+                            <i class="devicon-python-plain colored"></i>
+                            <i class="devicon-nodejs-plain colored"></i>
+                            <span>Python + Node.js</span>
+                        </div>
+                        <p>Assistants plus workflow automation connected to the systems your team already uses.</p>
+                    </div>
+                    <div class="price">
+                        <span class="currency">USD</span>
+                        <strong>1,200</strong>
+                        <span class="price-note">starting from</span>
+                    </div>
+                    <a href="index.html#contact" class="pricing-btn">
+                        Get Started
+                        <span>→</span>
+                    </a>
+                    <div class="pricing-divider"></div>
+                    <h4>What's included</h4>
+                    <ul class="pricing-features">
+                        <li>
+                            <span>✓</span>
+                            Everything in Starter
+                        </li>
+                        <li>
+                            <span>✓</span>
+                            Workflow automation across up to 3 systems
+                        </li>
+                        <li>
+                            <span>✓</span>
+                            Knowledge search over your documents
+                        </li>
+                        <li>
+                            <span>✓</span>
+                            Human approval steps
+                        </li>
+                        <li>
+                            <span>✓</span>
+                            Admin dashboard and analytics
+                        </li>
+                        <li>
+                            <span>✓</span>
+                            Team handover and training
+                        </li>
+                    </ul>
+                </article>
+                <article class="pricing-card">
+                    <div class="pricing-top">
+                        <span class="pricing-label">PLAN 03</span>
+                        <span class="complexity-badge complexity-high">High Complexity</span>
+                        <h3>Custom AI Platform</h3>
+                        <div class="pricing-plan-logos">
+                            <i class="devicon-python-plain colored"></i>
+                            <i class="devicon-docker-plain colored"></i>
+                            <span>Python + Docker</span>
+                        </div>
+                        <p>Predictive models, document AI and deep integration, scoped around your business.</p>
+                    </div>
+                    <div class="price custom-price">
+                        <strong>Custom</strong>
+                        <span class="price-note">Let's discuss your requirements</span>
+                    </div>
+                    <a href="index.html#contact" class="pricing-btn">
+                        Talk to Us
+                        <span>→</span>
+                    </a>
+                    <div class="pricing-divider"></div>
+                    <h4>What's included</h4>
+                    <ul class="pricing-features">
+                        <li>
+                            <span>✓</span>
+                            Predictive models on your own data
+                        </li>
+                        <li>
+                            <span>✓</span>
+                            Document and vision AI
+                        </li>
+                        <li>
+                            <span>✓</span>
+                            Integration into web, mobile or SaaS
+                        </li>
+                        <li>
+                            <span>✓</span>
+                            Security and permissions design
+                        </li>
+                        <li>
+                            <span>✓</span>
+                            Monitoring and ongoing support
+                        </li>
+                    </ul>
+                </article>
+            </div>
+
+            <div class="ai-price-group">
+                <h3>Machine learning solutions</h3>
+                <p>Predictive models, vision and document AI, built to run in production.</p>
+            </div>
+            <div class="pricing-grid ai-pricing-grid">
+                <article class="pricing-card">
+                    <div class="pricing-top">
+                        <span class="pricing-label">PLAN 04</span>
+                        <span class="complexity-badge complexity-low">Low Complexity</span>
+                        <h3>ML Proof of Concept</h3>
+                        <div class="pricing-plan-logos">
+                            <i class="devicon-jupyter-plain colored"></i>
+                            <i class="devicon-scikitlearn-plain colored"></i>
+                            <span>Jupyter + scikit-learn</span>
+                        </div>
+                        <p>A working model on your own data, so you can see the value before investing in production.</p>
+                    </div>
+                    <div class="price">
+                        <span class="currency">USD</span>
+                        <strong>900</strong>
+                        <span class="price-note">starting from</span>
+                    </div>
+                    <a href="index.html#contact" class="pricing-btn">
+                        Get Started
+                        <span>→</span>
+                    </a>
+                    <div class="pricing-divider"></div>
+                    <h4>What's included</h4>
+                    <ul class="pricing-features">
+                        <li>
+                            <span>✓</span>
+                            Problem framing and success metric
+                        </li>
+                        <li>
+                            <span>✓</span>
+                            Data audit and cleaning
+                        </li>
+                        <li>
+                            <span>✓</span>
+                            Baseline plus candidate models
+                        </li>
+                        <li>
+                            <span>✓</span>
+                            Evaluation report with error analysis
+                        </li>
+                        <li>
+                            <span>✓</span>
+                            Recommendation and roadmap
+                        </li>
+                    </ul>
+                </article>
+                <article class="pricing-card pricing-featured">
+                    <div class="popular-badge">MOST POPULAR</div>
+                    <div class="pricing-top">
+                        <span class="pricing-label">PLAN 05</span>
+                        <span class="complexity-badge complexity-medium">Medium Complexity</span>
+                        <h3>Production ML System</h3>
+                        <div class="pricing-plan-logos">
+                            <i class="devicon-scikitlearn-plain colored"></i>
+                            <i class="devicon-fastapi-plain colored"></i>
+                            <span>scikit-learn + FastAPI</span>
+                        </div>
+                        <p>A trained model served through an API, monitored and connected to your application.</p>
+                    </div>
+                    <div class="price">
+                        <span class="currency">USD</span>
+                        <strong>2,500</strong>
+                        <span class="price-note">starting from</span>
+                    </div>
+                    <a href="index.html#contact" class="pricing-btn">
+                        Get Started
+                        <span>→</span>
+                    </a>
+                    <div class="pricing-divider"></div>
+                    <h4>What's included</h4>
+                    <ul class="pricing-features">
+                        <li>
+                            <span>✓</span>
+                            Everything in Proof of Concept
+                        </li>
+                        <li>
+                            <span>✓</span>
+                            Feature pipeline and scheduled retraining
+                        </li>
+                        <li>
+                            <span>✓</span>
+                            Model served through a REST API
+                        </li>
+                        <li>
+                            <span>✓</span>
+                            Drift monitoring and alerts
+                        </li>
+                        <li>
+                            <span>✓</span>
+                            Explanations for key predictions
+                        </li>
+                        <li>
+                            <span>✓</span>
+                            Integration, documentation and handover
+                        </li>
+                    </ul>
+                </article>
+                <article class="pricing-card">
+                    <div class="pricing-top">
+                        <span class="pricing-label">PLAN 06</span>
+                        <span class="complexity-badge complexity-high">High Complexity</span>
+                        <h3>Vision &amp; Document AI</h3>
+                        <div class="pricing-plan-logos">
+                            <i class="devicon-opencv-plain colored"></i>
+                            <i class="devicon-pytorch-original colored"></i>
+                            <span>OpenCV + PyTorch</span>
+                        </div>
+                        <p>Extract data from invoices, forms and images, or detect defects, with a human review step.</p>
+                    </div>
+                    <div class="price">
+                        <span class="currency">USD</span>
+                        <strong>1,800</strong>
+                        <span class="price-note">starting from</span>
+                    </div>
+                    <a href="index.html#contact" class="pricing-btn">
+                        Get Started
+                        <span>→</span>
+                    </a>
+                    <div class="pricing-divider"></div>
+                    <h4>What's included</h4>
+                    <ul class="pricing-features">
+                        <li>
+                            <span>✓</span>
+                            OCR and field extraction, or image detection
+                        </li>
+                        <li>
+                            <span>✓</span>
+                            Trained on your real documents and images
+                        </li>
+                        <li>
+                            <span>✓</span>
+                            Human review queue for low-confidence cases
+                        </li>
+                        <li>
+                            <span>✓</span>
+                            Accuracy report per field or class
+                        </li>
+                        <li>
+                            <span>✓</span>
+                            API or batch processing
+                        </li>
+                    </ul>
+                </article>
+            </div>
+
+            <p class="ai-price-note">
+                * Prices are starting estimates in US Dollars (USD).
+                Final quotes depend on scope, data quality and the
+                systems involved.
+            </p>
+        </div>
+    </section>
+
+    <!-- =====================================================
+         PROCESS
+    ====================================================== -->
+    <section class="ai-process" id="process">
+        <div class="container">
+            <div class="ai-heading">
+                <div class="badge">
+                    OUR PROCESS
+                </div>
+                <h2>
+                    From Idea to
+                    <span>Working AI</span>
+                </h2>
+                <p>
+                    A clear path with something usable at every stage.
+                </p>
+            </div>
+            <div class="ai-process-grid">
+                <article>
+                    <b>01</b>
+                    <h3>Discover</h3>
+                    <p>We find the use cases with the clearest payoff and check your data and systems.</p>
+                </article>
+                <article>
+                    <b>02</b>
+                    <h3>Prototype</h3>
+                    <p>A working proof of concept on your real content so you can judge the results early.</p>
+                </article>
+                <article>
+                    <b>03</b>
+                    <h3>Build &amp; Integrate</h3>
+                    <p>Production build, connected to your tools, with security and permissions designed in.</p>
+                </article>
+                <article>
+                    <b>04</b>
+                    <h3>Monitor &amp; Improve</h3>
+                    <p>We track quality and cost after launch and keep improving with real usage.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================
+         FAQ
+    ====================================================== -->
+    <section class="ai-faq">
+        <div class="container">
+            <div class="ai-heading">
+                <div class="badge">
+                    FAQ
+                </div>
+                <h2>
+                    Common AI
+                    <span>Questions</span>
+                </h2>
+            </div>
+            <div class="faq-grid">
+                <details>
+                    <summary>Do we need a lot of data to get started?</summary>
+                    <p>Not usually. Most business AI projects build on pre-trained models and your own documents or records, so we can start with what you already have and improve it over time.</p>
+                </details>
+                <details>
+                    <summary>How much does an AI project cost?</summary>
+                    <p>Our packages above show starting prices for assistants, automation and machine learning projects. Larger or custom projects are quoted after a discovery call, based on scope, data and the systems involved.</p>
+                </details>
+                <details>
+                    <summary>How do you know a model is actually good?</summary>
+                    <p>We compare every model against a simple baseline and test it on data it has never seen. We report the metrics that match your decision, break errors down by segment and agree what good enough means before we build.</p>
+                </details>
+                <details>
+                    <summary>Do you always use deep learning?</summary>
+                    <p>No. For many business problems with tabular data, gradient boosting or even a simple regression is more accurate, cheaper and easier to explain. We use deep learning when the data, such as images, audio or text, calls for it.</p>
+                </details>
+                <details>
+                    <summary>What happens if the model gets worse over time?</summary>
+                    <p>Real-world data changes, which is called drift. We monitor inputs and prediction quality, alert you when they move, and retrain on a schedule or when quality drops.</p>
+                </details>
+                <details>
+                    <summary>Is our data safe?</summary>
+                    <p>We design around your data: only the information a feature needs is sent to a model, access follows your existing permissions, and we can use providers or hosting options that fit your privacy requirements.</p>
+                </details>
+                <details>
+                    <summary>How long does an AI project take?</summary>
+                    <p>A focused proof of concept often takes two to four weeks. Production integrations depend on scope, data quality and the systems involved, and we confirm a timeline after the discovery call.</p>
+                </details>
+                <details>
+                    <summary>Can you add AI to our existing website or app?</summary>
+                    <p>Yes. We commonly add assistants, search and automation to existing web, mobile and internal systems through APIs without rebuilding them.</p>
+                </details>
+                <details>
+                    <summary>How do you keep AI answers accurate?</summary>
+                    <p>We ground answers in your approved content, test against real questions, add human review where the stakes are high, and monitor quality after launch.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================
+         FINAL CTA
+    ====================================================== -->
+    <section class="ai-dark">
+        <div class="container">
+            <div class="ai-dark-grid">
+                <div>
+                    <div class="badge dark-badge">
+                        WHY CODECRAFTERS
+                    </div>
+                    <h2>
+                        AI Designed Around
+                        <span>Your Business.</span>
+                    </h2>
+                    <p>
+                        Tell us where your team loses time. We'll suggest
+                        what's worth automating and give you a clear,
+                        no-jargon plan and quote.
+                    </p>
+                </div>
+                <div class="ai-points">
+                    <div>
+                        <b>01</b>
+                        <p>
+                            <strong>Built on your own data</strong>
+                            <br>
+                            Answers and predictions grounded in your
+                            documents, records and approved content.
+                        </p>
+                    </div>
+                    <div>
+                        <b>02</b>
+                        <p>
+                            <strong>Works with your tools</strong>
+                            <br>
+                            Connected to your website, app and internal
+                            systems through APIs, with no rebuild.
+                        </p>
+                    </div>
+                    <div>
+                        <b>03</b>
+                        <p>
+                            <strong>Monitored after launch</strong>
+                            <br>
+                            We track quality and cost, and retrain or
+                            improve as real usage grows.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- FOOTER -->
+<div id="site-footer" data-variant="compact"></div>
+
+<!-- COMPONENTS -->
+<script src="js/components.js"></script>
+<script src="js/prices-loader.js"></script>
+<script src="js/plan-examples.js"></script>
+</body>
+</html>

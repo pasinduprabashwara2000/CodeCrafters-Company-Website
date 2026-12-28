@@ -1,0 +1,5 @@
+# Block direct access to internals
+<FilesMatch "^(config|bootstrap|price-defaults|plan-examples-lib|case-studies-lib|seo-lib|wa-lib|ai-lib|ats-lib)\.php$">
+    Require all denied
+</FilesMatch>
+Options -Indexes
